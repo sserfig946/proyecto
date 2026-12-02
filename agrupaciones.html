@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<!-- Declaración del tipo de documento HTML5 para la segunda página del proyecto -->
+<html lang="es">
+
+<head>
+    <!-- Codificación de caracteres UTF-8 -->
+    <meta charset="UTF-8">
+    <!-- Meta etiqueta viewport para mantener el diseño responsive en móviles -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título de la pestaña del navegador para esta segunda página -->
+    <title>Agrupaciones del Carnaval — Sergio Serrano Figueroa</title>
+    <!-- Reutiliza la misma hoja de estilos mediante ruta relativa para mantener la estética -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- ===================================================================
+         CABECERA FIJA (HEADER) — Idéntica a index.html
+         =================================================================== -->
+    <header class="cabecera-fija">
+        <h1>Examen AW — Sergio Serrano Figueroa</h1>
+    </header>
+
+    <!-- ===================================================================
+         CONTENEDOR PRINCIPAL (MENÚ LATERAL + CAJAS DE AGRUPACIONES)
+         =================================================================== -->
+    <div class="contenedor-principal">
+
+        <!-- MENÚ LATERAL IZQUIERDO CON ENLACE DE RETORNO A INDEX.HTML -->
+        <nav class="menu-lateral" aria-label="Menú de navegación de agrupaciones">
+            <h2>Enlaces</h2>
+            <ul>
+                <!-- Enlace relativo para volver a la página principal -->
+                <li>
+                    <a href="index.html">
+                        Inicio (Carnaval)
+                    </a>
+                </li>
+                <!-- Enlace externo con información sobre el Carnaval de Cádiz -->
+                <li>
+                    <a href="https://es.wikipedia.org/wiki/Carnaval_de_C%C3%A1diz" target="_blank" rel="noopener noreferrer">
+                        Carnaval Cádiz
+                    </a>
+                </li>
+                <!-- Enlace externo a Google -->
+                <li>
+                    <a href="https://www.google.com" target="_blank" rel="noopener noreferrer">
+                        Google
+                    </a>
+                </li>
+                <!-- Enlace directo a la carpeta compartida de Google Drive del alumno -->
+                <li>
+                    <a href="https://drive.google.com/drive/u/0/folders/1YQNYmXeQZIsXIxWykjjsdSpBqFFW7Kv6" target="_blank" rel="noopener noreferrer">
+                        Mi Google Drive
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- ZONA CENTRAL CON LAS 3 CAJAS SOBRE LAS AGRUPACIONES DEL CARNAVAL -->
+        <main class="zona-cajas">
+
+            <!-- CAJA 1: Chirigotas y Comparsas -->
+            <article class="caja">
+                <h2 class="caja-titulo">Chirigotas y Comparsas</h2>
+                <div class="caja-contenido">
+                    <p>
+                        La <strong>chirigota</strong> es la agrupación más humorística del Carnaval de Cádiz.
+                        Con entre 7 y 12 componentes, combina el doble sentido, la ironía y la sátira social en
+                        sus pasodobles, cuplés y popurrí.
+                    </p>
+                    <p>
+                        La <strong>comparsa</strong> apuesta por un tono más serio, poético y reivindicativo,
+                        destacando por la potencia vocal de sus voces y la cuidada puesta en escena de sus tipos.
+                    </p>
+                </div>
+                <!-- Pie propio de la primera caja -->
+                <div class="caja-pie">Modalidades populares</div>
+            </article>
+
+            <!-- CAJA 2: Coros y Cuartetos -->
+            <article class="caja">
+                <h2 class="caja-titulo">Coros y Cuartetos</h2>
+                <div class="caja-contenido">
+                    <p>
+                        El <strong>coro</strong> es la agrupación más numerosa (hasta 45 componentes) y tradicional.
+                        Acompañado por una orquesta de guitarras, bandurrias y laúdes, interpreta el clásico tango
+                        gaditano desde su carroza o batea.
+                    </p>
+                    <p>
+                        El <strong>cuarteto</strong> (de 3 a 5 integrantes) se caracteriza por su teatralidad y
+                        parodia hablada en verso, acompañado únicamente por claves, pitos de caña o pequeñas
+                        percusiones.
+                    </p>
+                </div>
+                <!-- Pie propio de la segunda caja -->
+                <div class="caja-pie">Tradición gaditana</div>
+            </article>
+
+            <!-- CAJA 3: Tabla resumen de modalidades del COAC -->
+            <article class="caja">
+                <h2 class="caja-titulo">Resumen del COAC</h2>
+                <div class="caja-contenido">
+                    <table class="tabla-carnaval">
+                        <!-- Fila de encabezados -->
+                        <thead>
+                            <tr>
+                                <th class="col-destacada">Tipo</th>
+                                <th>Mín.</th>
+                                <th>Máx.</th>
+                                <th>Pieza</th>
+                            </tr>
+                        </thead>
+                        <!-- Filas de datos con primera columna destacada -->
+                        <tbody>
+                            <tr>
+                                <td class="col-destacada">Coro</td>
+                                <td>16</td>
+                                <td>45</td>
+                                <td>Tango</td>
+                            </tr>
+                            <tr>
+                                <td class="col-destacada">Comparsa</td>
+                                <td>10</td>
+                                <td>15</td>
+                                <td>Pasodoble</td>
+                            </tr>
+                            <tr>
+                                <td class="col-destacada">Chirigota</td>
+                                <td>7</td>
+                                <td>12</td>
+                                <td>Cuplé</td>
+                            </tr>
+                            <tr>
+                                <td class="col-destacada">Cuarteto</td>
+                                <td>3</td>
+                                <td>5</td>
+                                <td>Parodia</td>
+                            </tr>
+                        </tbody>
+                        <!-- Fila inferior combinada y centrada -->
+                        <tfoot>
+                            <tr>
+                                <td colspan="4" class="fila-combinada">
+                                    Modalidades oficiales en el Gran Teatro Falla
+                                </td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+                <!-- Pie propio de la tercera caja -->
+                <div class="caja-pie">Concurso Oficial (COAC)</div>
+            </article>
+
+        </main>
+    </div>
+
+    <!-- ===================================================================
+         PIE DE PÁGINA FIJO (FOOTER) — Idéntico a index.html con gradiente
+         =================================================================== -->
+    <footer class="pie-fijo">
+        <p>Pie fijo con gradiente lineal de color — Carnaval de Cádiz (2º CFGM SMR)</p>
+    </footer>
+
+</body>
+
+</html>

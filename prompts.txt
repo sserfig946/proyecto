@@ -1,0 +1,29 @@
+# Registro de prompts utilizados - Examen Práctico HTML5 y CSS3
+# Alumno: Sergio Serrano Figueroa
+# IA utilizada: Antigravity (Gemini)
+# Enlace a la IA utilizada: [Pegar aquí la URL de la herramienta o conversación compartida]
+
+--- Prompt 1 ---
+HE HECHO ESTE EXAMEN Y QUIERO VOLVERLO A HACER PERO PASO A PASO CONTIGO
+(Adjuntas las 2 imágenes del enunciado del examen)
+
+--- Prompt 2 ---
+Sergio Serrano Figueroa
+
+--- Prompt 3 ---
+https://drive.google.com/drive/u/0/folders/1YQNYmXeQZIsXIxWykjjsdSpBqFFW7Kv6
+
+--- Prompt 4 ---
+si (crear hoja de estilos css/estilos.css paso 3)
+
+--- Prompt 5 ---
+ayudame con la imagen que sea la fachada del teatro
+
+--- Prompt 6 ---
+si (añadir diseño responsive @media queries en css/estilos.css paso 4)
+
+--- Prompt 7 ---
+si (crear segunda página agrupaciones.html manteniendo la estética paso 5)
+
+--- Prompt 8 ---
+vale, ahora necesito que se vea asi mas o menos (Adjunta captura de referencia con estética oscura, cabecera morada, cajas con pie blanco, marco blanco en la foto y tabla con cabecera azul, 1ª columna amarilla y 4ª fila crema)
