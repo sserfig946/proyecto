@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<!-- Declaración del tipo de documento HTML5 -->
+<html lang="es">
+
+<head>
+    <!-- Codificación de caracteres UTF-8 para mostrar correctamente tildes y la ñ -->
+    <meta charset="UTF-8">
+    <!-- Meta etiqueta viewport imprescindible para el diseño responsive en dispositivos móviles -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título de la pestaña del navegador -->
+    <title>Carnaval de Cádiz — Examen AW | Sergio Serrano Figueroa</title>
+    <!-- Enlace a la hoja de estilos externa usando ruta relativa (funciona en local y en hosting) -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- ===================================================================
+         CABECERA FIJA (HEADER)
+         Permanece siempre visible en la parte superior mediante position: fixed
+         =================================================================== -->
+    <header class="cabecera-fija">
+        <h1>Examen AW — Sergio Serrano Figueroa</h1>
+    </header>
+
+    <!-- ===================================================================
+         CONTENEDOR PRINCIPAL
+         Agrupa el menú lateral de navegación y la zona central de 3 cajas
+         =================================================================== -->
+    <div class="contenedor-principal">
+
+        <!-- MENÚ DE NAVEGACIÓN LATERAL IZQUIERDO -->
+        <nav class="menu-lateral" aria-label="Menú de enlaces principales">
+            <h2>Enlaces</h2>
+            <ul>
+                <!-- Enlace externo con información sobre el Carnaval de Cádiz -->
+                <li>
+                    <a href="https://es.wikipedia.org/wiki/Carnaval_de_C%C3%A1diz" target="_blank" rel="noopener noreferrer">
+                        Carnaval Cádiz
+                    </a>
+                </li>
+                <!-- Enlace externo al buscador Google -->
+                <li>
+                    <a href="https://www.google.com" target="_blank" rel="noopener noreferrer">
+                        Google
+                    </a>
+                </li>
+                <!-- Enlace directo a la carpeta compartida de Google Drive del alumno -->
+                <li>
+                    <a href="https://drive.google.com/drive/u/0/folders/1YQNYmXeQZIsXIxWykjjsdSpBqFFW7Kv6" target="_blank" rel="noopener noreferrer">
+                        Mi Google Drive
+                    </a>
+                </li>
+                <!-- Enlace relativo a la segunda página HTML del proyecto -->
+                <li>
+                    <a href="agrupaciones.html">
+                        Agrupaciones (2ª web)
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- ZONA CENTRAL CON LAS TRES CAJAS ALINEADAS HORIZONTALMENTE -->
+        <main class="zona-cajas">
+
+            <!-- CAJA 1 (IZQUIERDA): Texto informativo sobre el Carnaval de Cádiz -->
+            <article class="caja">
+                <h2 class="caja-titulo">Caja a la izquierda</h2>
+                <div class="caja-contenido">
+                    <p>
+                        El <strong>Carnaval de Cádiz</strong> es uno de los más famosos de España y del mundo,
+                        declarado Fiesta de Interés Turístico Internacional. Sus orígenes se remontan al siglo XVI,
+                        cuando Cádiz era uno de los puertos más importantes del Imperio español y recibía
+                        influencias comerciales y culturales de Venecia y Génova.
+                    </p>
+                    <p>
+                        Hoy en día destaca por el ingenio, la crítica social y el humor de sus agrupaciones
+                        (chirigotas, comparsas, coros y cuartetos) en el Gran Teatro Falla y en las calles del
+                        casco antiguo.
+                    </p>
+                </div>
+                <!-- Pie propio de la primera caja -->
+                <div class="caja-pie">Historia y Tradición</div>
+            </article>
+
+            <!-- CAJA 2 (CENTRO): Imagen representativa del Gran Teatro Falla -->
+            <article class="caja">
+                <h2 class="caja-titulo">Caja centro</h2>
+                <div class="caja-contenido caja-imagen">
+                    <!-- Imagen cargada con ruta relativa desde la carpeta img/ -->
+                    <img src="img/Gran_Teatro_Falla.jpg" alt="Fachada del Gran Teatro Falla de Cádiz">
+                </div>
+                <!-- Pie propio de la segunda caja -->
+                <div class="caja-pie">Gran Teatro Falla (Cádiz)</div>
+            </article>
+
+            <!-- CAJA 3 (DERECHA): Tabla de 5 columnas con primera columna destacada y 4ª fila combinada -->
+            <article class="caja">
+                <h2 class="caja-titulo">Tablas</h2>
+                <div class="caja-contenido">
+                    <table class="tabla-carnaval">
+                        <!-- Fila 1: Encabezados de lunes a viernes (5 columnas) -->
+                        <thead>
+                            <tr>
+                                <th class="col-destacada">Lunes</th>
+                                <th>Martes</th>
+                                <th>Miércoles</th>
+                                <th>Jueves</th>
+                                <th>Viernes</th>
+                            </tr>
+                        </thead>
+                        <!-- Filas 2 y 3: Agrupaciones y horarios con la primera columna destacada -->
+                        <tbody>
+                            <tr>
+                                <td class="col-destacada">Coros</td>
+                                <td>Comparsa</td>
+                                <td>Chirigota</td>
+                                <td>Cuarteto</td>
+                                <td>GRAN FINAL</td>
+                            </tr>
+                            <tr>
+                                <td class="col-destacada">20:00</td>
+                                <td>20:30</td>
+                                <td>20:30</td>
+                                <td>21:00</td>
+                                <td>22:00</td>
+                            </tr>
+                        </tbody>
+                        <!-- Fila 4: Celda única combinada con colspan="5" y centrada por CSS -->
+                        <tfoot>
+                            <tr>
+                                <td colspan="5" class="fila-combinada">
+                                    Pie de tabla combinado
+                                </td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+                <!-- Pie propio de la tercera caja -->
+                <div class="caja-pie">Pie de la tabla</div>
+            </article>
+
+        </main>
+    </div>
+
+    <!-- ===================================================================
+         PIE DE PÁGINA FIJO (FOOTER)
+         Permanecerá fijo en la parte inferior con un degradado linear-gradient
+         =================================================================== -->
+    <footer class="pie-fijo">
+        <p>Pie fijo con gradiente lineal de color — Carnaval de Cádiz (2º CFGM SMR)</p>
+    </footer>
+
+</body>
+
+</html>
